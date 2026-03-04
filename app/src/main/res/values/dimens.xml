@@ -1,0 +1,47 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="radio_button_conner_radius">5dp</dimen>
+    <dimen name="login_font_size">18dp</dimen>
+
+
+    <dimen name="step_image_size">30dp</dimen>
+    <dimen name="design_navigation_icon_size" tools:override="true">32dp</dimen>
+    <dimen name="design_navigation_separator_horizontal_padding">0dp</dimen>
+    <dimen name="design_navigation_icon_padding" tools:override="true">6dp</dimen>
+    <dimen name="fp_display_width">37dp</dimen>
+    <dimen name="fp_display_height">52dp</dimen>
+
+    <dimen name="checklist_icon_width">27dp</dimen>
+    <dimen name="checklist_icon_height">34dp</dimen>
+
+    <dimen name="checklist_chbox_width">19dp</dimen>
+    <dimen name="checklist_chbox_height">15dp</dimen>
+    <dimen name="language_text_size">18sp</dimen>
+    <dimen name="buttons_width">64dp</dimen>
+    <dimen name="buttons_height">65dp</dimen>
+    <dimen name="nav_header_vertical_spacing">16dp</dimen>
+
+    <dimen name="nav_header_height">170dp</dimen>
+    <dimen name="navigation_drawer_width">240dp</dimen>
+
+    <dimen name="selection_icon_width">34dp</dimen>
+    <dimen name="selection_icon_height">35dp</dimen>
+    <dimen name="result_box_dim">60dp</dimen>
+    <dimen name="card_padding">60dp</dimen>
+
+
+
+    <dimen name="finger_ph_width_height">22dp</dimen>
+
+
+    <dimen name="image_width">120dp</dimen>
+    <dimen name="image_final_width">32dp</dimen>
+    <dimen name="spacing_normal">16dp</dimen>
+
+    <dimen name="ten">10sp</dimen>
+    <dimen name="fifteen">15sp</dimen>
+    <dimen name="seventeen">17sp</dimen>
+</resources>

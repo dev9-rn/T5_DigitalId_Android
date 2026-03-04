@@ -1,0 +1,48 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+
+def localProperties = new Properties()
+def localPropertiesFile = new File(rootProject.projectDir, "local.properties")
+if (localPropertiesFile.exists()) {
+    localProperties.load(new FileInputStream(localPropertiesFile))
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url "https://dev-repo.tech5-sa.com/repository/maven-releases/"
+            metadataSources {
+                mavenPom()
+                artifact()
+            }
+            credentials {
+                username = localProperties.getProperty('MAVEN_USER')
+                password = localProperties.getProperty('MAVEN_PASSWORD')
+            }
+        }
+        jcenter()
+    }
+}
+
+rootProject.name = "T5_DigitalId_new"
+include ':app'
+include ':AirsnapFaceUI'
+include ':AirsnapFaceCore'
+include ':AirsnapFinger'
+include ':AirsnapFingerUI'
+
+include ':tensorflow-lite-support'
+include ':tensorflow-lite'
+include ':tensorflow-lite-select-tf-ops'
+
+include ':T5CryptographClient'
+include ':OmniMatch'

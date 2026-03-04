@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/new_background"
+        tools:context="ai.tech5.view.NewSettingsActivity">
+
+        <androidx.cardview.widget.CardView
+            style="@style/CardViewStyle"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".7"
+                        android:text="@string/min_width"
+                        android:textColor="@color/colorPrimary" />
+
+                    <EditText
+                        android:id="@+id/etMinWidth"
+                        android:layout_width="0dp"
+                        android:layout_height="28dp"
+                        android:layout_weight=".3"
+                        android:background="@drawable/bg_edittext"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:textColor="@color/colorPrimary" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".7"
+                        android:text="@string/max_width"
+                        android:textColor="@color/colorPrimary" />
+
+                    <EditText
+                        android:id="@+id/etMaxWidth"
+                        android:layout_width="0dp"
+                        android:layout_height="28dp"
+                        android:layout_weight=".3"
+                        android:background="@drawable/bg_edittext"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:textColor="@color/colorPrimary" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".7"
+                        android:text="@string/box_width_settings"
+                        android:textColor="@color/colorPrimary" />
+
+                    <EditText
+                        android:id="@+id/etBoxWidth"
+                        android:layout_width="0dp"
+                        android:layout_height="28dp"
+                        android:layout_weight=".3"
+                        android:background="@drawable/bg_edittext"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:textColor="@color/colorPrimary" />
+
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_save"
+                    style="@style/ButtonStyle"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/divider12"
+                    android:layout_width="match_parent"
+                    android:layout_margin="16dp"
+                    android:onClick="onClickSubmit"
+                    android:text="@string/change_url" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </RelativeLayout>
+
+
+</layout>

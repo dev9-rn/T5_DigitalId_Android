@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.tech5.safetynet",
+  "variantName": "release",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 79,
+      "versionName": "3.0.4",
+      "outputFile": "T5_DigitalId_new-v3.0.4(79)-2024_03_01_16_11_58.apk"
+    }
+  ],
+  "elementType": "File"
+}

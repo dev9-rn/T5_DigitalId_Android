@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="ai.tech5.view.EnrollUserActivity">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="25dp">
+
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:adjustViewBounds="true"
+                android:src="@drawable/enroll_header" />
+
+            <androidx.cardview.widget.CardView style="@style/CardViewStyle">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/InputTextLayout">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_name"
+                            style="@style/InputEditText"
+                            android:hint="@string/name_hint" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/InputTextLayout">
+
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_dob"
+                            style="@style/InputEditText"
+                            android:focusable="false"
+                            android:hint="@string/dob_hint"
+                            android:inputType="none"
+                            android:longClickable="false"
+                            android:maxLength="50"
+                            android:maxLines="1" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout style="@style/InputTextLayout">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_email"
+                            style="@style/InputEditText"
+                            android:hint="@string/email_hint"
+                            android:inputType="textEmailAddress" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+
+                    <com.google.android.material.textfield.TextInputLayout style="@style/InputTextLayout">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_ref_id"
+                            style="@style/InputEditText"
+                            android:hint="@string/ref_id_hint"
+                            android:inputType="textEmailAddress" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+
+                    <Spinner
+                        android:id="@+id/sp_validity_list"
+                        style="@style/SpinnerLayout"
+                        android:entries="@array/validity_list"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <ImageButton
+                android:id="@+id/btn_capture_face"
+                android:layout_width="fill_parent"
+                android:layout_height="80dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:adjustViewBounds="true"
+                android:background="@drawable/capture_face_button"
+                android:scaleType="fitCenter" />
+
+
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="1dp"
+                android:layout_margin="15dp"
+                android:background="@color/dark_blue" />
+
+            <LinearLayout
+                android:id="@+id/finger_capture_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextTitle"
+                    android:layout_gravity="center_horizontal"
+                    android:text="@string/select_combinations" />
+
+                <Spinner
+                    android:id="@+id/sp_finger_selection"
+                    style="@style/SpinnerLayout"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:entries="@array/fingers" />
+
+
+                <ImageButton
+                    android:id="@+id/btn_capture_finger"
+                    android:layout_width="fill_parent"
+                    android:layout_height="80dp"
+                    android:layout_gravity="end"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/capture_fingers_btn"
+
+                    android:text="@string/capture"
+                    tools:ignore="UsingOnClickInXml" />
+
+                <View
+                    android:layout_width="fill_parent"
+                    android:layout_height="1dp"
+                    android:layout_margin="15dp"
+                    android:background="@color/dark_blue" />
+            </LinearLayout>
+
+
+            <ImageButton
+                android:id="@+id/btn_enroll"
+                android:layout_width="fill_parent"
+                android:layout_height="80dp"
+                android:layout_gravity="end"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:adjustViewBounds="true"
+                android:background="@drawable/enroll_button"
+                android:onClick="onClickEnroll"
+                android:text="@string/capture" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
